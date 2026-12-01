@@ -3,7 +3,7 @@
 // @namespace    https://chat.openai.com/
 // @version      5.3.0
 // @description  Lecteur Big Picture ULTRA pour Deezer : pause synchronisée, timeline glissable, répétition, file d'attente, Flow, couleurs séparées et horloges SVG lisibles, sans surcouche sur les pochettes.
-// @author       OpenAI
+// @author       Totatsic
 // @match        https://www.deezer.com/*
 // @match        https://deezer.com/*
 // @match        http://www.deezer.com/*
